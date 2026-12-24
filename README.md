@@ -1,1 +1,24 @@
-# TuanDepTrai
+# Tuấn Đẹp Trai
+
+Trợ lý đăng nhập Võ Lâm Tiếu Ngạo trên Windows: đăng nhập lần lượt các acc, mở và tích Auto Train có sẵn của server, vào lại khi rớt mạng.
+
+## Tải về
+
+**[Tải TuanDepTrai.exe](https://raw.githubusercontent.com/BQT148/TuanDepTrai/main/TuanDepTrai.exe)**
+
+Chỉ tải một lần. Có bản mới thì tool tự cập nhật, acc đang chơi không bị văng.
+
+## Cách dùng
+
+1. Cài game trước, để màn hình ở tỉ lệ 100%.
+2. Mở TuanDepTrai.exe. Tool chưa có chữ ký số của Windows nên có thể hiện cảnh báo.
+3. Thẻ **Tài khoản**: thêm acc. Acc phải có sẵn nhân vật.
+4. Tích các acc cần chạy, bấm **CHẠY ACC ĐÃ TÍCH**.
+5. Dừng nhanh: Ctrl + F12.
+
+## Nên biết
+
+- Tài khoản và mật mã được mã hoá, chỉ lưu trên máy của bạn, không gửi đi đâu.
+- Tool tự tải bản mới từ trang này. Mỗi bản có chữ ký, sai chữ ký thì không cài.
+- Tool không sửa file game, không đồ sát, không PK. Mỗi server có quy định riêng, hãy hỏi admin trước khi dùng.
+- Phần proxy là tuỳ chọn, dùng [sing-box](https://github.com/SagerNet/sing-box) 1.14.11, giấy phép GPLv3.
