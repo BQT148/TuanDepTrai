@@ -15,10 +15,12 @@ Chỉ tải một lần. Có bản mới thì tool tự cập nhật, acc đang 
 3. Thẻ **Tài khoản**: thêm acc. Acc phải có sẵn nhân vật.
 4. Tích các acc cần chạy, bấm **CHẠY ACC ĐÃ TÍCH**.
 5. Dừng nhanh: Ctrl + F12.
+6. Máy mới hoặc chạy không được: vào thẻ **Tuỳ chọn**, bấm **Kiểm tra máy này**, thiếu gì tool chỉ cách sửa.
 
 ## Nên biết
 
 - Tài khoản và mật mã được mã hoá, chỉ lưu trên máy của bạn, không gửi đi đâu.
 - Tool tự tải bản mới từ trang này. Mỗi bản có chữ ký, sai chữ ký thì không cài.
 - Tool không sửa file game, không đồ sát, không PK. Mỗi server có quy định riêng, hãy hỏi admin trước khi dùng.
+- Server đang chặn máy ảo (VMware, VirtualBox), hãy dùng máy thật.
 - Phần proxy là tuỳ chọn, dùng [sing-box](https://github.com/SagerNet/sing-box) 1.14.11, giấy phép GPLv3.
