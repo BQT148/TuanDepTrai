@@ -17,6 +17,10 @@ Chỉ tải một lần. Có bản mới thì tool tự cập nhật, acc đang 
 5. Dừng nhanh: Ctrl + F12.
 6. Máy mới hoặc chạy không được: vào thẻ **Tuỳ chọn**, bấm **Kiểm tra máy này**, thiếu gì tool chỉ cách sửa.
 
+## Cài sang máy mới
+
+Ở máy cũ, thẻ **Các máy**, bấm **Mang tool sang máy khác** rồi chép thư mục đó sang Desktop máy mới. Mở lên là tool tự nhận cài đặt, tự tìm game và kiểm tra máy. Tài khoản, mật mã game và proxy không đi theo, bạn gõ lại ở máy mới.
+
 ## Nên biết
 
 - Tài khoản và mật mã được mã hoá, chỉ lưu trên máy của bạn, không gửi đi đâu.
