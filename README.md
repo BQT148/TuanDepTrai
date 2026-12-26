@@ -1,6 +1,6 @@
 # Tuấn Đẹp Trai
 
-Trợ lý đăng nhập Võ Lâm Tiếu Ngạo trên Windows: đăng nhập lần lượt các acc, mở và tích Auto Train có sẵn của server, vào lại khi rớt mạng.
+Trợ lý đăng nhập Võ Lâm Tiếu Ngạo trên Windows: đăng nhập lần lượt các acc, vào lại khi rớt mạng, dùng được proxy. Không đụng vào Auto Train.
 
 ## Tải về
 
