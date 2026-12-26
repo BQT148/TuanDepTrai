@@ -14,8 +14,9 @@ Chỉ tải một lần. Có bản mới thì tool tự cập nhật, acc đang 
 2. Mở TuanDepTrai.exe. Tool chưa có chữ ký số của Windows nên có thể hiện cảnh báo.
 3. Thẻ **Tài khoản**: thêm acc. Acc phải có sẵn nhân vật.
 4. Tích các acc cần chạy, bấm **CHẠY ACC ĐÃ TÍCH**.
-5. Dừng nhanh: Ctrl + F12.
-6. Máy mới hoặc chạy không được: vào thẻ **Tuỳ chọn**, bấm **Kiểm tra máy này**, thiếu gì tool chỉ cách sửa.
+5. Acc tự đăng nhập bằng tay: vào hẳn trong game rồi bấm **Nhận acc mở tay**, tool đưa từng cửa sổ lên, bạn bấm đúng tên acc để tool canh rớt mạng.
+6. Dừng nhanh: Ctrl + F12.
+7. Máy mới hoặc chạy không được: vào thẻ **Tuỳ chọn**, bấm **Kiểm tra máy này**, thiếu gì tool chỉ cách sửa.
 
 ## Cài sang máy mới
 
